@@ -1,8 +1,8 @@
 import React from 'react';
-import { Upload, Waves, Brain, Scale, CheckCircle } from 'lucide-react';
+import { Mic, Waves, Brain, Scale, CheckCircle } from 'lucide-react';
 
 const stages = [
-  { icon: Upload, label: 'Uploading', color: 'text-primary' },
+  { icon: Mic, label: 'Recording Mixture', color: 'text-primary' },
   { icon: Waves, label: 'Speech Separation', color: 'text-secondary' },
   { icon: Brain, label: 'Voice Embedding', color: 'text-accent' },
   { icon: Scale, label: 'Cosine Similarity', color: 'text-primary' },
